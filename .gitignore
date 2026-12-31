@@ -1,6 +1,7 @@
 .venv
 .env
-__pycache__/
+__pycache__
 data/bookings.json
 data/logs.txt
 .claude
+.idea
